@@ -1,0 +1,15 @@
+# Compiled class files
+*.class
+
+# Java build artifacts
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
